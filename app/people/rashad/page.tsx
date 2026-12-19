@@ -101,7 +101,7 @@ export default function RashadProfilePage() {
             <a href="https://cleve.ai" className={linkCls}>cleve.ai</a>), a VC-backed
             startup that raised US$110K and is used by over 40,000 people. He published AI
             research with MIT on CreativeGAN at 19, has spoken at 30+ events on AI and
-            technology, judges hackathons, and makes AI safety advocacy content for 40K+
+            technology, judges hackathons, and makes AI safety advocacy content that has reached 10M+ views and 40K+
             followers across TikTok, Instagram, LinkedIn and X.
           </p>
           <div className="flex items-center gap-3 mb-8 text-sm text-black/60">
