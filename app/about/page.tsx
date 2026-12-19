@@ -1,13 +1,10 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CommitteeSection from "./CommitteeSection";
 
-export const metadata: Metadata = {
-  title: "About",
-  description:
-    "Meet the founding team and committee behind Build for Public — a volunteer-run movement shipping open-source tech for NGOs and the public good across Southeast Asia.",
-};
+export const metadata: Metadata = pageMeta("/about", "About", "Meet the founding team and committee behind Build for Public — a volunteer-run movement shipping open-source tech for NGOs and the public good across Southeast Asia.");
 
 export default function AboutPage() {
   return (

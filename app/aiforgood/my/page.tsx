@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     "NGO tech volunteer",
     "AI for good Malaysia",
   ],
-  alternates: { canonical: "https://buildforpublic.com/aiforgood/my" },
+  alternates: { canonical: "https://www.buildforpublic.com/aiforgood/my" },
   openGraph: {
     type: "website",
     siteName: "Build for Public",
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     title: "Tech for Good & Digital Volunteering in Malaysia",
     description:
       "Volunteer your tech skills for the public good. Join an open-source movement building digital tools for NGOs and communities across Southeast Asia.",
-    url: "https://buildforpublic.com/aiforgood/my",
+    url: "https://www.buildforpublic.com/aiforgood/my",
     images: [{ url: "/og/buildforpublic.png", width: 1600, height: 827, alt: "Build for Public — Tech for good in Malaysia." }],
   },
   twitter: {

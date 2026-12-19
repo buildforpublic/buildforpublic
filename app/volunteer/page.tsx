@@ -1,15 +1,12 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { SITE } from "@/lib/constants";
 import VolunteerForm from "./VolunteerForm";
 import MemberJoinButton from "./MemberJoinButton";
 
-export const metadata: Metadata = {
-  title: "Join us",
-  description:
-    "Two ways to join Build for Public: become a member instantly with Google, or apply as a volunteer to work on NGO projects and lead the community.",
-};
+export const metadata: Metadata = pageMeta("/volunteer", "Join us", "Two ways to join Build for Public: become a member instantly with Google, or apply as a volunteer to work on NGO projects and lead the community.");
 
 const MEMBER_PERKS = [
   "Attend monthly build events in KL",

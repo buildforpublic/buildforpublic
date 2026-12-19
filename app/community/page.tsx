@@ -1,15 +1,12 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import MemberDirectory from "./MemberDirectory";
 import Events from "@/app/components/sections/Events";
 import MemberAvatarStack from "@/components/MemberAvatarStack";
 
-export const metadata: Metadata = {
-  title: "Community",
-  description:
-    "Meet the builders, advocates, researchers, and organizers of Build for Public — open-source tech for the public good, built by volunteers across Southeast Asia.",
-};
+export const metadata: Metadata = pageMeta("/community", "Community", "Meet the builders, advocates, researchers, and organizers of Build for Public — open-source tech for the public good, built by volunteers across Southeast Asia.");
 
 export default function CommunityPage() {
   return (

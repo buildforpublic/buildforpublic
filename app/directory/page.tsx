@@ -1,13 +1,10 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import DirectoryBoard from "./DirectoryBoard";
 
-export const metadata: Metadata = {
-  title: "Projects Board",
-  description:
-    "Browse NGO requests, open project ideas to pick up, open-source projects to contribute to, and community builds. Build public-interest tech with Build for Public.",
-};
+export const metadata: Metadata = pageMeta("/directory", "Projects Board", "Browse NGO requests, open project ideas to pick up, open-source projects to contribute to, and community builds. Build public-interest tech with Build for Public.");
 
 export default function DirectoryPage() {
   return (

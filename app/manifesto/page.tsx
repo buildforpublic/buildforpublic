@@ -1,14 +1,10 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { MANIFESTO_CLAIMS } from "@/lib/constants";
 
-export const metadata: Metadata = {
-  title: "Manifesto",
-  description:
-    "We build open-source software for the communities the market leaves behind. Our commitments: open by default, impact over profit, community-driven.",
-  alternates: { canonical: "https://buildforpublic.com/manifesto" },
-};
+export const metadata: Metadata = pageMeta("/manifesto", "Manifesto", "We build open-source software for the communities the market leaves behind. Our commitments: open by default, impact over profit, community-driven.");
 
 const COMMITMENTS = [
   {

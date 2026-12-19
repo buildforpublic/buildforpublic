@@ -1,0 +1,26 @@
+# Build for Public
+
+> A volunteer community that builds open-source tech for NGOs, nonprofits and the public good, starting in Malaysia and Southeast Asia.
+
+Build for Public connects volunteer builders (developers, designers, students and advocates) with NGOs and community groups that need software but cannot afford to commission it. Projects are free, built in public, and the code stays open. Founded by Muhammad Fathy Rashad (https://www.mfrashad.com).
+
+## Key pages
+
+- [Home](https://www.buildforpublic.com/): what Build for Public is and how it works
+- [Manifesto](https://www.buildforpublic.com/manifesto): what we believe and why we exist
+- [About](https://www.buildforpublic.com/about): the founding team and committee
+- [Community](https://www.buildforpublic.com/community): builders, advocates, researchers and organizers, plus events
+- [Projects Board](https://www.buildforpublic.com/directory): NGO requests, open project ideas and open-source builds
+- [Volunteer](https://www.buildforpublic.com/volunteer): join as a member or apply as a volunteer
+- [Request a project](https://www.buildforpublic.com/request): NGOs and community groups can ask for free tech help
+- [Free tech for NGOs](https://www.buildforpublic.com/aiforgood/ngo): how NGOs get free, open-source websites and tools
+- [Tech for good in Malaysia](https://www.buildforpublic.com/aiforgood/my): volunteering your tech skills in Malaysia
+- [Resources](https://www.buildforpublic.com/resources): initiatives and technologies working in the public interest
+- [Brand and media kit](https://www.buildforpublic.com/brand): logo, colors and boilerplate
+- [Founder: Muhammad Fathy Rashad](https://www.buildforpublic.com/people/rashad)
+
+## Contact
+
+- X: https://x.com/build4public
+- Instagram: https://instagram.com/build4public
+- GitHub: https://github.com/buildforpublic

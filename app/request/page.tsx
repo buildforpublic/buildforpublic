@@ -1,14 +1,11 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { SITE } from "@/lib/constants";
 import RequestForm from "./RequestForm";
 
-export const metadata: Metadata = {
-  title: "Submit a Project Request",
-  description:
-    "Is your NGO, nonprofit, or community group facing a problem that technology could solve? Tell us about it. Build for Public matches your needs with volunteer builders who build free, open-source tools.",
-};
+export const metadata: Metadata = pageMeta("/request", "Submit a Project Request", "Is your NGO, nonprofit, or community group facing a problem that technology could solve? Tell us about it. Build for Public matches your needs with volunteer builders who build free, open-source tools.");
 
 export default function RequestPage() {
   return (

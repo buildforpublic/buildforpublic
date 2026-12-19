@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     "volunteer tech nonprofit Malaysia",
     "aiforgood.my",
   ],
-  alternates: { canonical: "https://buildforpublic.com/aiforgood" },
+  alternates: { canonical: "https://www.buildforpublic.com/aiforgood" },
   openGraph: {
     type: "website",
     siteName: "Build for Public",
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     title: "AI for Good Malaysia — Build for Public",
     description:
       "Build for Public brings together volunteer builders and NGOs to ship open-source tech for the public good in Malaysia and Southeast Asia.",
-    url: "https://buildforpublic.com/aiforgood",
+    url: "https://www.buildforpublic.com/aiforgood",
     images: [{ url: "/og/buildforpublic.png", width: 1600, height: 827, alt: "Build for Public — AI for Good Malaysia." }],
   },
   twitter: {

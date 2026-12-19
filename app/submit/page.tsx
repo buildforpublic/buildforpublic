@@ -1,13 +1,10 @@
 import type { Metadata } from "next";
+import { pageMeta } from "@/lib/seo";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SubmitForm from "./SubmitForm";
 
-export const metadata: Metadata = {
-  title: "Submit a Project",
-  description:
-    "Share your project with the Build for Public community. Post your open-source build on the Projects Board so others can contribute, fork, and build on it.",
-};
+export const metadata: Metadata = pageMeta("/submit", "Submit a Project", "Share your project with the Build for Public community. Post your open-source build on the Projects Board so others can contribute, fork, and build on it.");
 
 export default function SubmitPage() {
   return (

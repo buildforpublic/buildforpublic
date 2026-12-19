@@ -20,7 +20,7 @@ const DESCRIPTION =
   "A movement of volunteer builders shipping open-source software for NGOs, nonprofits, and the communities the market leaves behind.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://buildforpublic.com"),
+  metadataBase: new URL("https://www.buildforpublic.com"),
   title: {
     default: "Build for Public",
     template: "%s — Build for Public",
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     "Malaysia",
     "Southeast Asia",
   ],
-  authors: [{ name: "Build for Public", url: "https://buildforpublic.com" }],
+  authors: [{ name: "Build for Public", url: "https://www.buildforpublic.com" }],
   creator: "Build for Public",
   robots: {
     index: true,
@@ -49,9 +49,9 @@ export const metadata: Metadata = {
     siteName: "Build for Public",
     title: "Build for Public - Open Tech for NGOs and the Public Good",
     description: DESCRIPTION,
-    url: "https://buildforpublic.com",
+    url: "https://www.buildforpublic.com",
     locale: "en_US",
-    images: [{ url: "https://buildforpublic.com/og/buildforpublic.png", width: 1600, height: 827, alt: "Build for Public — Build in public for the public." }],
+    images: [{ url: "https://www.buildforpublic.com/og/buildforpublic.png", width: 1600, height: 827, alt: "Build for Public — Build in public for the public." }],
   },
   twitter: {
     card: "summary_large_image",
@@ -59,10 +59,7 @@ export const metadata: Metadata = {
     creator: "@build4public",
     title: "Build for Public - Open Tech for NGOs and the Public Good",
     description: DESCRIPTION,
-    images: ["https://buildforpublic.com/og/buildforpublic.png"],
-  },
-  alternates: {
-    canonical: "https://buildforpublic.com",
+    images: ["https://www.buildforpublic.com/og/buildforpublic.png"],
   },
 };
 
