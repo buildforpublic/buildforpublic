@@ -104,7 +104,6 @@ export default function RashadProfilePage() {
             technology, judges hackathons, and makes AI safety advocacy content for 40K+
             followers across TikTok, Instagram, LinkedIn and X.
           </p>
-          <CaseStudyCard title={"Building a volunteer team that ships free websites for NGOs"} tagline={"A digital-volunteering movement where builders make free, open-source websites for NGOs in a day, then hand them over so the staff can keep them running with AI."} url={"https://www.mfrashad.com/projects/buildforpublic"} image={"https://www.mfrashad.com/case-studies/buildforpublic/thumb.webp"} />
           <div className="flex items-center gap-3 mb-8 text-sm text-black/60">
             <span>Founder of</span>
             <a href="/">
@@ -127,6 +126,8 @@ export default function RashadProfilePage() {
               <a href="https://instagram.com/rashadventure" className={linkCls}>Instagram</a>
             </li>
           </ul>
+          <p className="text-base text-black/70 leading-relaxed mt-6 mb-3">Read more about how Build for Public was built in this case study.</p>
+          <CaseStudyCard title={"Building a volunteer team that ships free websites for NGOs"} tagline={"A digital-volunteering movement where builders make free, open-source websites for NGOs in a day, then hand them over so the staff can keep them running with AI."} url={"https://www.mfrashad.com/projects/buildforpublic"} image={"https://www.mfrashad.com/case-studies/buildforpublic/thumb.webp"} />
         </div>
       </section>
       <Footer />
