@@ -5,14 +5,14 @@ import Footer from "@/components/Footer";
 const URL = "https://www.buildforpublic.com/people/rashad";
 
 export const metadata: Metadata = {
-  title: "Muhammad Fathy Rashad (Rashad)",
+  title: "Muhammad Fathy Rashad (Rashad) — Tech-for-Good Founder, AI Engineer & Speaker",
   description:
-    "Muhammad Fathy Rashad (Rashad) is an AI engineer and the co-founder & CTO of Cleve, a venture-backed startup used by over 40,000 people. He founded Build for Public, a community of volunteer builders who ship open-source tools with NGOs.",
+    "Muhammad Fathy Rashad, who goes by Rashad, is a tech-for-good founder, AI engineer and speaker. He started Build for Public to get open-source tech built for NGOs.",
   alternates: { canonical: URL },
   openGraph: {
     type: "profile",
     siteName: "Build for Public",
-    title: "Muhammad Fathy Rashad (Rashad) — Build for Public",
+    title: "Muhammad Fathy Rashad (Rashad) — Tech-for-Good Founder, AI Engineer & Speaker",
     description:
       "Muhammad Fathy Rashad (Rashad) is an AI engineer, co-founder & CTO of Cleve, and founder of Build for Public.",
     url: URL,
@@ -33,7 +33,8 @@ const jsonLd = {
     url: "https://www.mfrashad.com",
     image: "https://www.buildforpublic.com/people/rashad.jpg",
     affiliation: { "@type": "Organization", "@id": "https://www.buildforpublic.com/#organization", name: "Build for Public" },
-    jobTitle: "AI Engineer, Co-founder & CTO at Cleve",
+    jobTitle: "Founder, Build for Public · AI engineer · Speaker",
+    knowsAbout: ["Artificial intelligence", "AI safety", "Startups", "Public speaking", "Open-source software", "Tech for good"],
     worksFor: { "@type": "Organization", name: "Cleve", url: "https://cleve.ai" },
     sameAs: [
       "https://www.mfrashad.com",
@@ -71,20 +72,21 @@ export default function RashadProfilePage() {
             Muhammad Fathy Rashad
           </h1>
           <p className="text-sm text-black/50 mb-8">
-            Rashad · AI engineer · Co-founder &amp; CTO at Cleve
+            Founder, Build for Public · AI engineer · Speaker
           </p>
           <p className="text-base text-black/70 leading-relaxed mb-8">
             <a href="https://www.mfrashad.com" className={linkCls}>
               Muhammad Fathy Rashad
             </a>
-            , who goes by Rashad, started <a href="/" className={linkCls}>Build for Public</a> to
-            get more open-source tech built for NGOs and the public good. He is an AI
-            engineer and the co-founder &amp; CTO of Cleve (
-            <a href="https://cleve.ai" className={linkCls}>cleve.ai</a>), a venture-backed
-            startup that raised US$110K and is used by over 40,000 people. He published
-            research with MIT on CreativeGAN at 19, has given 30+ talks on AI and
-            technology, and judges hackathons. He also makes advocacy content on AI safety
-            for 40K+ followers across TikTok, Instagram, LinkedIn and X.
+            , who goes by Rashad, is a tech-for-good founder, AI engineer and speaker. He
+            started <a href="/" className={linkCls}>Build for Public</a> to get more
+            open-source tech built for NGOs and the public good. He is also a startup
+            founder: co-founder &amp; CTO of Cleve (
+            <a href="https://cleve.ai" className={linkCls}>cleve.ai</a>), a VC-backed
+            startup that raised US$110K and is used by over 40,000 people. He published AI
+            research with MIT on CreativeGAN at 19, has spoken at 30+ events on AI and
+            technology, judges hackathons, and makes AI safety advocacy content for 40K+
+            followers across TikTok, Instagram, LinkedIn and X.
           </p>
           <div className="flex items-center gap-3 mb-8 text-sm text-black/60">
             <span>Founder of</span>
