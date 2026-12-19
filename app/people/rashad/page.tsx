@@ -25,6 +25,7 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
   url: URL,
+  relatedLink: ["https://www.mfrashad.com/projects/buildforpublic", "https://www.mfrashad.com/projects"],
   mainEntity: {
     "@type": "Person",
     "@id": "https://www.mfrashad.com/#person",
@@ -47,6 +48,21 @@ const jsonLd = {
     ],
   },
 };
+
+function CaseStudyCard({ title, tagline, url, image }: { title: string; tagline: string; url: string; image: string }) {
+  return (
+    <a href={url} className="block rounded-2xl overflow-hidden border border-black/20 bg-white mb-8 hover:border-black transition-colors">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={image} alt={title} width={1200} height={750} loading="lazy" className="w-full h-auto" />
+      <div className="p-5">
+        <p className="text-xs font-semibold uppercase tracking-wider text-black/50 mb-1">Case study</p>
+        <p className="font-semibold text-black leading-snug mb-1">{title}</p>
+        <p className="text-sm text-black/60 leading-relaxed mb-2">{tagline}</p>
+        <p className="text-sm font-medium text-black">Read the case study on mfrashad.com →</p>
+      </div>
+    </a>
+  );
+}
 
 const linkCls = "underline underline-offset-2 hover:text-black";
 
@@ -88,6 +104,7 @@ export default function RashadProfilePage() {
             technology, judges hackathons, and makes AI safety advocacy content for 40K+
             followers across TikTok, Instagram, LinkedIn and X.
           </p>
+          <CaseStudyCard title={"Building a volunteer team that ships free websites for NGOs"} tagline={"A digital-volunteering movement where builders make free, open-source websites for NGOs in a day, then hand them over so the staff can keep them running with AI."} url={"https://www.mfrashad.com/projects/buildforpublic"} image={"https://www.mfrashad.com/case-studies/buildforpublic/thumb.webp"} />
           <div className="flex items-center gap-3 mb-8 text-sm text-black/60">
             <span>Founder of</span>
             <a href="/">

@@ -19,7 +19,7 @@ export default function TheSolution() {
                 Our approach is simple but radical: we use open-source collaboration to turn changemakers into builders, and builders into changemakers. By bringing together developers who want to do good and domain experts who deeply understand the problems, we are removing the friction of building public-interest tech — and championing a culture that encourages keeping the tools we build public, free, and <OpenTooltip />.
               </p>
               <p>
-                Right now, AI is dissolving the traditional barriers to entry. The cost of software creation is collapsing, and the gap between knowing a problem deeply and shipping a solution has never been smaller. We are harnessing this shift to ship digital infrastructure that actually matters: a professional can now build what an NGO needs in 1–3 hours of volunteered time, and we teach NGO staff to use AI so they can maintain and update it themselves afterwards.
+                Right now, AI is dissolving the traditional barriers to entry. The cost of software creation is collapsing, and the gap between knowing a problem deeply and shipping a solution has never been smaller. We are harnessing this shift to ship digital infrastructure that actually matters. In practice, a skilled volunteer can ship a useful tool for a charity in one to three hours, and we show the NGO's team how to use AI to keep it running on their own.
               </p>
             </div>
           </div>
