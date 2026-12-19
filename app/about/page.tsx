@@ -25,6 +25,13 @@ export default function AboutPage() {
             &quot;tech for public good&quot; into real things shipped for real NGOs —
             and we&apos;re still growing. Some seats are open. One of them might be yours.
           </p>
+          <p className="text-sm text-black/50 mb-8">
+            Founded by{" "}
+            <a href="/people/rashad" className="underline underline-offset-2 hover:text-black">
+              Rashad
+            </a>
+            .
+          </p>
           <a href="/volunteer" className="btn-primary btn-primary-yellow inline-block">
             Join the team →
           </a>
