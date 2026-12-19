@@ -25,6 +25,9 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfilePage",
   url: URL,
+  dateModified: "2026-12-20",
+  datePublished: "2026-12-20",
+  publisher: { "@id": "https://www.buildforpublic.com/#organization" },
   relatedLink: ["https://www.mfrashad.com/projects/buildforpublic", "https://www.mfrashad.com/projects"],
   mainEntity: {
     "@type": "Person",
@@ -90,6 +93,9 @@ export default function RashadProfilePage() {
           <p className="text-sm text-black/50 mb-8">
             Founder, Build for Public · AI engineer · Speaker
           </p>
+          <p className="text-xs text-black/40 -mt-6 mb-8">
+            Profile published by Build for Public · Updated December 2026
+          </p>
           <p className="text-base text-black/70 leading-relaxed mb-8">
             <a href="https://www.mfrashad.com" className={linkCls}>
               Muhammad Fathy Rashad
@@ -99,10 +105,10 @@ export default function RashadProfilePage() {
             open-source tech built for NGOs and the public good. He is also a startup
             founder: co-founder &amp; CTO of Cleve (
             <a href="https://cleve.ai" className={linkCls}>cleve.ai</a>), a VC-backed
-            startup that raised US$110K and is used by over 40,000 people. He published AI
-            research with MIT on CreativeGAN at 19, has spoken at 30+ events on AI and
+            startup that raised US$110K and is used by over 40,000 people. He published <a href="https://doi.org/10.1115/DETC2021-68103" className={linkCls}>AI
+            research with MIT on CreativeGAN</a> at 19, has spoken at 30+ events on AI and
             technology, judges hackathons, and makes AI safety advocacy content that has reached 10M+ views and 40K+
-            followers across TikTok, Instagram, LinkedIn and X.
+            followers (as of December 2026) across TikTok, Instagram, LinkedIn and X.
           </p>
           <div className="flex items-center gap-3 mb-8 text-sm text-black/60">
             <span>Founder of</span>
