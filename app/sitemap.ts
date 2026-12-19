@@ -10,5 +10,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/aiforgood`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE}/aiforgood/my`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE}/aiforgood/ngo`, lastModified: new Date(), changeFrequency: "monthly", priority: 0.9 },
+    { url: "https://www.buildforpublic.com/people/rashad", lastModified: new Date(), changeFrequency: "yearly", priority: 0.4 },
   ];
 }

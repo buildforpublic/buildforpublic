@@ -60,7 +60,7 @@ I run a non-profit community initiative called Build for Public (https://buildfo
 
 In exchange for letting us use the space for free, here's what we can offer:
 ☕ Customers: I'll heavily encourage all 15-30 attendees to buy food, coffee, and drinks throughout the event — a great win-win if you have quieter hours during the day!
-📱 TikTok Promotion: I'm a content creator with 16K followers. My cafe posts average 100K-500K views, with over 3M cumulative views (see my work: https://www.rashadcodes.com/create). I'd love to create a dedicated photo carousel post highlighting {recipient} as our generous venue partner!
+📱 TikTok Promotion: I'm a content creator with 16K followers. My cafe posts average 100K-500K views, with over 3M cumulative views (see my work: https://www.mfrashad.com/content). I'd love to create a dedicated photo carousel post highlighting {recipient} as our generous venue partner!
 🤝 Brand Goodwill: Your space will be officially credited for supporting a local tech-for-good movement.
 
 All we'd really need is good WiFi and plugs! Let me know if you'd be open to chatting about this?
@@ -80,7 +80,7 @@ I lead Build for Public, a community initiative where volunteers gather to build
 
 Since we're a non-profit initiative, we're looking to borrow a space for free, but we want to make sure it brings real value to your business in return:
 • F&B Sales: We'll heavily encourage all attendees to purchase food and drinks to support you. If your cafe typically has lower traffic during the morning or mid-day, this is a perfect win-win to help fill the space with paying customers.
-• Marketing & Exposure: I'm a TikTok content creator (16K followers) with a track record of viral cafe photo carousels (averaging 100K-500K views per post, over 3M cumulative views). I'd love to create a dedicated carousel post promoting your cafe as our venue partner: https://www.rashadcodes.com/create
+• Marketing & Exposure: I'm a TikTok content creator (16K followers) with a track record of viral cafe photo carousels (averaging 100K-500K views per post, over 3M cumulative views). I'd love to create a dedicated carousel post promoting your cafe as our venue partner: https://www.mfrashad.com/content
 • Social Impact: A great opportunity to align your brand with a community doing social good in KL.
 
 Our main requirement is solid WiFi (a projector/screen would be amazing, but not strictly necessary!). Would you be open to hosting us? Happy to discuss further over DM or drop by in person.
@@ -100,7 +100,7 @@ I hope you're having a great week! I love the aesthetic of your space and wanted
 I lead Build for Public, a community initiative where folks gather to build tech projects for local non-profits. We're hosting our first KL meetup on Sunday, June 28th and are looking for a space to host about 20-30 volunteers for a 3-4 hour block (flexible between 11 AM and 4 PM).
 
 Since we're a non-profit initiative, we're looking to borrow a space for free, but we want to make sure we drive real value to your business in return:
-• Marketing & Exposure: I'm a TikTok content creator (16K followers) with a track record of viral venue/cafe reviews (averaging 100K-500K views per post, over 3M cumulative views). I'd love to create a dedicated carousel post highlighting your space as our generous venue partner: https://www.rashadcodes.com/create
+• Marketing & Exposure: I'm a TikTok content creator (16K followers) with a track record of viral venue/cafe reviews (averaging 100K-500K views per post, over 3M cumulative views). I'd love to create a dedicated carousel post highlighting your space as our generous venue partner: https://www.mfrashad.com/content
 • Direct Networking: You'll have 20-30 professionals and builders experiencing your space firsthand — a great way to generate future paid bookings or memberships.
 • Brand Goodwill: Your space will be officially credited for supporting a tech-for-good movement in KL.
 
@@ -122,7 +122,7 @@ I lead Build for Public, a community initiative where volunteers gather to build
 
 Since we're a non-profit initiative, we're looking to borrow a space for free, but we want to make sure it drives real value for you in return:
 • Impact Alignment: Since we're building tech infrastructure for local non-profits, hosting us directly supports the broader NGO ecosystem in Malaysia — something I know you care deeply about.
-• Marketing & Exposure: I'm a TikTok content creator (16K followers) with a track record of viral venue photo carousels (averaging 100K-500K views per post, over 3M cumulative views). I'd love to create a dedicated carousel post highlighting {recipient} as a space that champions local community initiatives: https://www.rashadcodes.com/create
+• Marketing & Exposure: I'm a TikTok content creator (16K followers) with a track record of viral venue photo carousels (averaging 100K-500K views per post, over 3M cumulative views). I'd love to create a dedicated carousel post highlighting {recipient} as a space that champions local community initiatives: https://www.mfrashad.com/content
 • Community Networking: You'll have 20-30 tech professionals and builders experiencing your space firsthand — a great way to generate future paid bookings.
 
 Our main requirement is solid WiFi (a projector/screen to present the projects would be amazing, but not strictly necessary!). Would you be open to hosting us? Happy to discuss further!
