@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import CommitteeSection from "./CommitteeSection";
 
 export const metadata: Metadata = {
-  title: "About — Build for Public",
+  title: "About",
   description:
     "Meet the founding team and committee behind Build for Public — a volunteer-run movement shipping open-source tech for NGOs and the public good across Southeast Asia.",
 };
@@ -27,13 +27,6 @@ export default function AboutPage() {
             Build for Public is volunteer-run. This is the founding crew turning
             &quot;tech for public good&quot; into real things shipped for real NGOs —
             and we&apos;re still growing. Some seats are open. One of them might be yours.
-          </p>
-          <p className="text-sm text-black/50 mb-8">
-            Founded by{" "}
-            <a href="/people/rashad" className="underline underline-offset-2 hover:text-black">
-              Rashad
-            </a>
-            .
           </p>
           <a href="/volunteer" className="btn-primary btn-primary-yellow inline-block">
             Join the team →

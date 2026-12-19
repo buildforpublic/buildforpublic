@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import DirectoryBoard from "./DirectoryBoard";
 
 export const metadata: Metadata = {
-  title: "Projects Board — Build for Public",
+  title: "Projects Board",
   description:
     "Browse NGO requests, open project ideas to pick up, open-source projects to contribute to, and community builds. Build public-interest tech with Build for Public.",
 };

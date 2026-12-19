@@ -4,7 +4,7 @@ import Footer from "@/components/Footer";
 import SubmitForm from "./SubmitForm";
 
 export const metadata: Metadata = {
-  title: "Submit a Project — Build for Public",
+  title: "Submit a Project",
   description:
     "Share your project with the Build for Public community. Post your open-source build on the Projects Board so others can contribute, fork, and build on it.",
 };

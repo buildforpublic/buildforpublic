@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import AdminDashboard from "./AdminDashboard";
 
 export const metadata: Metadata = {
-  title: "Admin — Build for Public",
+  title: "Admin",
 };
 
 export default function AdminPage() {

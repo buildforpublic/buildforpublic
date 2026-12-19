@@ -64,6 +64,7 @@ function isDirectorLevel(m: Member) {
 //   "Co-Director" — there's never a lone "Director" alongside a co-director.)
 // - Everything else uses its stored role title.
 function displayRole(m: Member, all: Member[]) {
+  if (/^co-?founder$/i.test(m.roleTitle || "")) return "Founder";
   if (!isDirectorLevel(m)) return m.roleTitle;
   const inDept = all.filter((x) => x.department === m.department && isDirectorLevel(x));
   const filledDirector = inDept.some((x) => x.slotType === "filled");
@@ -141,7 +142,15 @@ function FilledCard({ m, all }: { m: Member; all: Member[] }) {
         )
       }
     >
-      <p className="font-bold text-black leading-tight">{m.name}</p>
+      <p className="font-bold text-black leading-tight">
+        {m.name === "Muhammad Fathy Rashad" ? (
+          <a href="/people/rashad" className="underline underline-offset-2 hover:text-black/70">
+            {m.name}
+          </a>
+        ) : (
+          m.name
+        )}
+      </p>
       <p className="text-sm text-black/55 mt-1 leading-snug">{displayRole(m, all)}</p>
       <Socials m={m} />
     </Card>

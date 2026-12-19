@@ -5,7 +5,7 @@ import { SITE } from "@/lib/constants";
 import RequestForm from "./RequestForm";
 
 export const metadata: Metadata = {
-  title: "Submit a Project Request — Build for Public",
+  title: "Submit a Project Request",
   description:
     "Is your NGO, nonprofit, or community group facing a problem that technology could solve? Tell us about it. Build for Public matches your needs with volunteer builders who build free, open-source tools.",
 };

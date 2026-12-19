@@ -6,7 +6,7 @@ import Events from "@/app/components/sections/Events";
 import MemberAvatarStack from "@/components/MemberAvatarStack";
 
 export const metadata: Metadata = {
-  title: "Community — Build for Public",
+  title: "Community",
   description:
     "Meet the builders, advocates, researchers, and organizers of Build for Public — open-source tech for the public good, built by volunteers across Southeast Asia.",
 };

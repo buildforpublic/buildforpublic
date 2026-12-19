@@ -6,7 +6,7 @@ import VolunteerForm from "./VolunteerForm";
 import MemberJoinButton from "./MemberJoinButton";
 
 export const metadata: Metadata = {
-  title: "Join Build for Public",
+  title: "Join us",
   description:
     "Two ways to join Build for Public: become a member instantly with Google, or apply as a volunteer to work on NGO projects and lead the community.",
 };
