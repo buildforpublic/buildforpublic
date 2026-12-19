@@ -98,6 +98,8 @@ type PublicMember = {
 export const patchImageUrl = mutation({
   args: { clerkId: v.string(), imageUrl: v.string() },
   handler: async (ctx, { clerkId, imageUrl }) => {
+    const identity = await ctx.auth.getUserIdentity();
+    if (!identity || identity.subject !== clerkId) throw new ConvexError("Not authorized.");
     const doc = await ctx.db
       .query("members")
       .withIndex("by_clerk_id", (q) => q.eq("clerkId", clerkId))

@@ -1,5 +1,5 @@
 import { mutation, query } from "./_generated/server";
-import { v } from "convex/values";
+import { ConvexError, v } from "convex/values";
 
 export const getByClerkId = query({
   args: { clerkId: v.string() },
@@ -24,6 +24,8 @@ export const upsert = mutation({
     causes: v.optional(v.array(v.string())),
   },
   handler: async (ctx, args) => {
+    const identity = await ctx.auth.getUserIdentity();
+    if (!identity || identity.subject !== args.clerkId) throw new ConvexError("Not authorized.");
     const existing = await ctx.db
       .query("profiles")
       .withIndex("by_clerk_id", (q) => q.eq("clerkId", args.clerkId))

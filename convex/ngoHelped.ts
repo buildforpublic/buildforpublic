@@ -1,5 +1,6 @@
 import { v } from "convex/values";
 import { query, mutation, internalMutation } from "./_generated/server";
+import { requireAdmin } from "./admin";
 
 export const list = query({
   args: {},
@@ -30,6 +31,7 @@ export const create = mutation({
     order: v.optional(v.number()),
   },
   handler: async (ctx, args) => {
+    await requireAdmin(ctx);
     return await ctx.db.insert("ngoHelped", args);
   },
 });
@@ -53,6 +55,7 @@ export const update = mutation({
     order: v.optional(v.number()),
   },
   handler: async (ctx, { id, ...fields }) => {
+    await requireAdmin(ctx);
     await ctx.db.patch(id, fields);
     return id;
   },
@@ -61,6 +64,7 @@ export const update = mutation({
 export const remove = mutation({
   args: { id: v.id("ngoHelped") },
   handler: async (ctx, { id }) => {
+    await requireAdmin(ctx);
     await ctx.db.delete(id);
     return id;
   },
