@@ -73,10 +73,6 @@ export default function RashadProfilePage() {
           <p className="text-sm text-black/50 mb-8">
             Rashad · AI engineer · Co-founder &amp; CTO at Cleve
           </p>
-          <p className="text-base text-black/70 leading-relaxed mb-6">
-            Rashad founded Build for Public, a community of volunteer builders who
-            ship open-source tools with NGOs and community organisations.
-          </p>
           <p className="text-base text-black/70 leading-relaxed mb-8">
             <a href="https://www.mfrashad.com" className={linkCls}>
               Muhammad Fathy Rashad
