@@ -11,6 +11,7 @@ import WeLove from "@/app/components/sections/WeLove";
 import Invitation from "@/app/components/sections/Invitation";
 import Events from "@/app/components/sections/Events";
 import MeetupRecap from "@/app/components/sections/MeetupRecap";
+import NGOsShipped from "@/app/components/sections/NGOsShipped";
 import LandingFooter from "@/app/components/sections/LandingFooter";
 
 export const dynamic = "force-dynamic";
@@ -77,11 +78,12 @@ export default function Home() {
       <section id="main-content" className="pt-16">
         <Hero />
       </section>
+      <NGOsShipped />
+      <MeetupRecap />
       <TheMoment />
       <TheSolution />
       <WhoShowsUp />
       <Events />
-      <MeetupRecap />
       <WhatWeDo />
       <WhatWeBelieve />
       <Projects />

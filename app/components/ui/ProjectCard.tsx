@@ -12,11 +12,12 @@ interface ProjectCardProps {
   image: string;
   status: string | null;
   accentBg: string;
+  caseStudyHref?: string;
 }
 
 export default function ProjectCard({
   name, tagline, description, builtBy, builtWith, whoFor,
-  primaryLink, codeLink, image, status, accentBg,
+  primaryLink, codeLink, image, status, accentBg, caseStudyHref,
 }: ProjectCardProps) {
   return (
     <article className="card flex flex-col overflow-hidden">
@@ -57,7 +58,7 @@ export default function ProjectCard({
           ))}
         </dl>
 
-        <div className="flex gap-3 mt-auto">
+        <div className="flex flex-wrap gap-3 mt-auto">
           <a
             href={primaryLink.href}
             target="_blank"
@@ -76,6 +77,17 @@ export default function ProjectCard({
               style={{ fontSize: "0.875rem", padding: "8px 16px" }}
             >
               {codeLink.label}
+            </a>
+          )}
+          {caseStudyHref && (
+            <a
+              href={caseStudyHref}
+              target="_blank"
+              rel="noopener"
+              className="btn-pill btn-pill-outline text-sm"
+              style={{ fontSize: "0.875rem", padding: "8px 16px" }}
+            >
+              Case study
             </a>
           )}
         </div>

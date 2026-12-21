@@ -13,11 +13,12 @@ interface NGOCardProps {
   codeLink: { label: string; href: string } | null;
   accentBg: string;
   image?: string;
+  caseStudyHref?: string;
 }
 
 export default function NGOCard({
   name, country, flag, cause, tagline, description,
-  helpedWith, whoFor, primaryLink, codeLink, accentBg, image,
+  helpedWith, whoFor, primaryLink, codeLink, accentBg, image, caseStudyHref,
 }: NGOCardProps) {
   return (
     <article className="card flex flex-col overflow-hidden">
@@ -68,7 +69,7 @@ export default function NGOCard({
           ))}
         </dl>
 
-        <div className="flex gap-3 mt-auto">
+        <div className="flex flex-wrap gap-3 mt-auto">
           <a
             href={primaryLink.href}
             target="_blank"
@@ -87,6 +88,17 @@ export default function NGOCard({
               style={{ fontSize: "0.875rem", padding: "8px 16px" }}
             >
               {codeLink.label}
+            </a>
+          )}
+          {caseStudyHref && (
+            <a
+              href={caseStudyHref}
+              target="_blank"
+              rel="noopener"
+              className="btn-pill btn-pill-outline text-sm"
+              style={{ fontSize: "0.875rem", padding: "8px 16px" }}
+            >
+              Case study
             </a>
           )}
         </div>

@@ -1,5 +1,5 @@
 import ProjectCard from "@/app/components/ui/ProjectCard";
-import NGOHelpedSection from "@/app/components/sections/NGOHelpedSection";
+import { caseStudyFor } from "@/lib/caseStudies";
 import BrickField from "@/app/components/decorations/bricks/BrickField";
 
 // Lighter, edge-only bricks for Projects — don't compete with the project cards
@@ -11,6 +11,20 @@ const PROJECTS_BRICKS = [
 ];
 
 const PROJECTS = [
+  {
+    name: "Uncover the Offer",
+    tagline: "Apply to a fake overseas job, safely, and see how trafficking starts.",
+    description:
+      "A campaign against human trafficking through fake overseas job offers. Mira, an AI recruiter for a company that doesn't exist, stops you the moment you'd send your passport and shows you every red flag. Plus The Layover, an hour-long pixel story game, and five short videos with 300K+ views.",
+    builtBy: "Build for Public + Team Enlighten",
+    builtWith: "Project Liber8 x UNODC Creators Innovation Lab",
+    whoFor: "Young Malaysians looking for work abroad",
+    primaryLink: { label: "Try it", href: "https://tervaxa.com" },
+    codeLink: { label: "Code", href: "https://github.com/mfrashad/uncover-the-offer" },
+    image: "/projects/uncover-the-offer.webp",
+    status: "Open source",
+    accentBg: "#12141a",
+  },
   {
     name: "OpenNGO",
     tagline: "A directory of Malaysia's NGOs, with an API anyone can build on.",
@@ -38,20 +52,6 @@ const PROJECTS = [
     image: "/projects/bookshelf.png",
     status: null,
     accentBg: "#fff200",
-  },
-  {
-    name: "Pocket of Pink",
-    tagline: "Gender empowerment for young people through art and education.",
-    description:
-      "Founded by Ain Husniza after her viral campaign against school rape culture, Pocket of Pink uses art, advocacy, and Comprehensive Sexuality Education to empower youth and challenge harmful gender norms. We helped them ship their site in a day using AI.",
-    builtBy: "Build for Public + Pocket of Pink team",
-    builtWith: "Pocket of Pink",
-    whoFor: "Anyone supporting or seeking support from Pocket of Pink",
-    primaryLink: { label: "Visit", href: "https://pocketofpink.com" },
-    codeLink: { label: "Code", href: "https://github.com/mfrashad/pocketofpink" },
-    image: "/projects/pocketofpink.png",
-    status: null,
-    accentBg: "#ffc0a1",
   },
   {
     name: "AI Adoption by Country",
@@ -85,11 +85,10 @@ export default function Projects() {
         </h2>
         <div className="grid sm:grid-cols-2 gap-8">
           {PROJECTS.map((p) => (
-            <ProjectCard key={p.name} {...p} />
+            <ProjectCard key={p.name} {...p} caseStudyHref={caseStudyFor(p.name)} />
           ))}
         </div>
 
-        <NGOHelpedSection />
       </div>
     </section>
   );
